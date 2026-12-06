@@ -46,7 +46,9 @@ is lost.
 
 ## Download and build
 
-You need Windows 10 or 11 and nothing else.
+Prebuilt: grab `DopplersGpuMon-v1.0.0.zip` from the [Releases](../../releases) page, unpack, run. (The exe is unsigned, so Windows SmartScreen may warn on first start.)
+
+Or build it yourself. You need Windows 10 or 11 and nothing else.
 
 1. Download the repository (green **Code** button → *Download ZIP*) and unpack it.
 2. **Double-click `build.cmd`.**
@@ -87,3 +89,7 @@ Anyone can download and fork the project, and pull requests are welcome. Changes
 merged only after approval by the repository owner.
 
 The icon is drawn by code: `tools/makeicon.cpp` writes `assets/gpumon.ico`.
+
+## License
+
+[MIT](LICENSE) - free to use, modify and redistribute.
